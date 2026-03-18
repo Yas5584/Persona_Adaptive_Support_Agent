@@ -1,0 +1,11 @@
+API Error 500:
+This indicates a server-side issue. Check logs and validate request payload.
+
+Login Issue:
+Ensure correct credentials. Reset password if needed.
+
+Payment Failure:
+Check payment gateway logs and retry transaction.
+
+Slow Application:
+Possible due to high server load or inefficient queries.
